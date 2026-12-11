@@ -40,6 +40,8 @@ Develop native Android applications with direct MedWand device connectivity.
 
 [Sample Application and Documentation](https://github.com/MedWand/Developer-Suite-Android)
 
+[MedWand Maven Packages](https://central.sonatype.com/artifact/com.medwand/mwsdk)
+
 ### iPadOS
 
 Develop native iPad applications with integrated MedWand device communication.
@@ -101,7 +103,7 @@ Review the documentation for your selected platform to determine supported capab
 ## Getting Started
 
 1. Select your target development platform.
-2. Obtain a MedWand SDK license and required licensing information, where applicable.
+2. Obtain a MedWand SDK license.
 3. Download or clone the corresponding sample application from GitHub.
 4. Install the required SDK packages and development dependencies.
 5. Configure the sample application according to the repository documentation.
@@ -118,16 +120,10 @@ Refer to the corresponding GitHub repository and package distribution service fo
 
 Access MedWand developer repositories, sample application source code and platform-specific documentation.
 
-[MedWand GitHub Developer Repositories](https://github.com/MedWand)
+[MedWand GitHub Developer Repositories](https://github.com/orgs/MedWand/repositories)
 
 **Technical Support**
 
 For SDK integration questions and technical assistance, please visit the MedWand Support Center.
 
-[MedWand Support Center](https://support.medwand.com/)
-
-**Enterprise Licensing**
-
-For developer licensing, commercial integration and enterprise partnership opportunities, please contact a MedWand representative.
-
-[Contact MedWand](https://medwand.com/)
+[MedWand Support Center](https://support.medwand.com/portal/en/kb/medwand-support/developers/medwand-developer-suite)
